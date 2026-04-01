@@ -1,6 +1,7 @@
 import time
 inventory = []
 
+# instead of the text being spammed as a whole it pastes letter by letter by using a function called slow_print
 def slow_print(text, new_line=True):
     for char in text:
         print(char, end="", flush=True)
@@ -8,13 +9,13 @@ def slow_print(text, new_line=True):
     
     if new_line:
         print()
-# instead of the text being spammed as a whole it pastes letter by letter by using a function called slow_print
 
+# same thing for input but using a function called slow_input
 def slow_input(prompt):
     slow_print(prompt, new_line=False)
     return input()
-# same thing for input but using a function called slow_input
 
+# makes sure user only presses enter
 def press_enter():
     while True:
         user_input = slow_input("Press Enter to continue...")
@@ -23,7 +24,6 @@ def press_enter():
             break
         else:
             slow_print("Invalid input")
-# makes sure user only presses enter
 
 name = slow_input("enter your name: ")
 
@@ -125,7 +125,30 @@ while True:
     else:
         slow_print("you can only choose 1 or 2")
 
-# data chip secrets for a secret ending
+if choice1 == "1":
+    slow_print(f"{name}: who are you?")
+    slow_print("Viktor: m-my name is Viktor")
+    slow_print("Viktor: I am a scientist and a ripperdoc at Arasaka")
+    slow_print("Viktor: I have been trying to leave Arasaka for so long")
+    slow_print("Viktor: but they will not let me")
+    slow_print("Viktor: please take this data chip and expose them")
+    print()
+    while True:
+        take_chip= slow_input("take data chip (yes/no)?: ").lower()
+        if take_chip == "yes":
+            slow_print(f"{name}: thank you Viktor I will make sure to expose them")
+            inventory.append("data chip")
+            has_chip = True
+            break
+        elif take_chip == "no":
+            slow_print(f"{name}: screw off")
+            has_chip = False
+            break
+        else:
+            slow_print("invalid input try again")
+elif choice1 == "2":
+    slow_print(f"{name}: *ignoring Viktor and continuing*")
+    
 def data_chip():
     slow_print("ACCESSING DATA CHIP...")
     slow_print("")
@@ -162,25 +185,40 @@ def data_chip():
     slow_print(f"{name} is the latest test subject")
     slow_print(f"Subject awakening status: impossible")
 
-if choice1 == "1":
-    path = "talk to Viktor"
-    slow_print(f"{name}: who are you?")
-    slow_print("Viktor: m-my name is Viktor")
-    slow_print("Viktor: I am a scientist and a ripperdoc at Arasaka")
-    slow_print("Viktor: I have been trying to leave Arasaka for so long")
-    slow_print("Viktor: but they will not let me")
-    slow_print("Viktor: please take this data chip and expose them")
-    print()
-    while True:
-        take_chip= slow_input("take data chip (yes/no)?: ").lower()
-        if take_chip == "yes":
-            slow_print(f"{name}: thank you Viktor I will make sure to expose them")
-            inventory.append("data chip")
-            has_chip = True
-            break
-        elif take_chip == "no":
-            slow_print(f"{name}: screw off")
-            has_chip = False
-            break
-        else:
-            slow_print("invalid input try again")
+slow_print("you need to move")
+slow_print("*you have three paths to choose from*")
+slow_print("*you must choose how to proceed*")
+print()
+
+# class selection
+slow_print("select a class")
+slow_print("1-combat")
+slow_print("2-stealth")
+slow_print("3-netrunner")
+
+while True:
+    player_class = slow_input("select a class: ")
+    if player_class == "1":
+        slow_print("You picked Combat.")
+        slow_print("You rely on raw strength and direct confrontation.")
+        slow_print("This path focuses on fighting enemies head on and surviving through force.")
+        slow_print("Weapons and medkits will be especially useful to you.")
+        player_class = "combat"
+        break
+    elif player_class == "2":
+        slow_print("You picked Stealth.")
+        slow_print("You survive by staying unseen and thinking carefully.")
+        slow_print("This path focuses on avoiding detection, bypassing threats, and using disguise.")
+        slow_print("A single mistake can expose you, but careful choices make escape much easier.")
+        player_class = "stealth"
+        break
+    elif player_class == "3":
+        slow_print("You picked Netrunner.")
+        slow_print("You rely on hacking, system control, and sharp thinking.")
+        slow_print("This path focuses on terminals, locked systems, and digital access.")
+        slow_print("If you use the facility systems correctly, you may escape without direct combat.")
+        player_class = "netrunner"
+        break
+    else:
+        slow_print("invalid input")
+        
