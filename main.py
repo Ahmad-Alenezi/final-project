@@ -252,6 +252,7 @@ def stealth():
     has_implant_weapon = False
     can_hack = False
     can_stealth = True
+    inventory.append("flash bomb")
 
     slow_print("You picked Stealth.")
     slow_print("You rely on patience, precision, and staying unseen.")
@@ -279,3 +280,133 @@ elif player_class == "stealth":
     stealth()
 elif player_class == "netrunner":
     netrunner()
+
+# i will reuse this a lot so i made a function to view inventory 
+def view_inventory():
+    slow_print("Inventory:")
+    
+    if len(inventory) == 0:
+        slow_print("Your inventory is empty.")
+    else:
+        for item in inventory:
+            slow_print(f"- {item}")
+
+# going to next room
+
+slow_print("hallway splits into 3 directions")
+slow_print("each looks different")
+slow_print("you do not fully know what is inside")
+print()
+
+if player_class == "netrunner":
+    slow_print("...static...")
+    slow_print("...connection established...")
+    print()
+
+    slow_print("Unknown Voice: Can you hear me?")
+    slow_print("Unknown Voice: Do not panic.")
+    slow_print("Unknown Voice: I am not part of the facility.")
+    print()
+
+    slow_print(f"{name}: who is this")
+    print()
+
+    slow_print("Lucy: My name is Lucy.")
+    slow_print("Lucy: I have been inside their systems for a long time.")
+    slow_print("Lucy: I saw what they did to you.")
+    print()
+
+    slow_print("Lucy: You do not have much time.")
+    slow_print("Lucy: Security is collapsing, but it will not stay that way.")
+    print()
+
+    slow_print("Lucy: In front of you are three paths.")
+    slow_print("Lucy: Each one leads somewhere different.")
+    print()
+
+    slow_print("Lucy: The Server Room is full of terminals.")
+    slow_print("Lucy: I can guide you through it if you can access the systems.")
+    print()
+
+    slow_print("Lucy: The Security Wing is dangerous.")
+    slow_print("Lucy: Guards and drones are still active there.")
+    print()
+
+    slow_print("Lucy: The ventilation system is narrow and unstable.")
+    slow_print("Lucy: But it might allow you to move without being seen.")
+    print()
+
+    slow_print("Lucy: Choose carefully.")
+    slow_print("Lucy: I will be watching.")
+    print()
+
+def useless_room(room_name):
+    slow_print(f"You can not go to/do anything in {room_name}")
+    slow_print("*tip: some classes can do things in certain rooms that other classes can not*")
+    press_enter()
+
+def risky_room(room_name):
+    slow_print(f"You have entered {room_name}")
+    slow_print("which is a risky room")
+    slow_print("do you want to proceed?")
+    print()
+    while True:
+        proceed_risky = slow_input("(yes/no): ").lower()
+
+        if proceed_risky == "yes":
+            return True
+        elif proceed_risky == "no":
+            return False
+        else:
+            slow_print("Invalid input")
+
+def guard1():
+    global enemy_health, enemy_power, has_keycard, has_uniform
+
+    enemy_health = 80
+    enemy_power = random.randint(10,15)
+    has_keycard = True
+    has_uniform = False
+
+def guard2():
+    global enemy_health, enemy_power, has_keycard, has_uniform
+
+    enemy_health = 80
+    enemy_power = random.randint(10,15)
+    has_keycard = False
+    has_uniform = True
+
+def drone():
+    global enemy_health, enemy_power
+
+    enemy_health = 50
+    enemy_power = random.randint(15,20)
+
+
+while True:
+    slow_print("1-Server room")
+    slow_print("2-Security Wing")
+    slow_print("3-Vent")
+    slow_print("4-view inventory")  
+
+    options2 = slow_input("pick your option: ")
+    if player_class == "combat":
+        if options2 == "1":
+            useless_room("server room")
+        elif options2 == "2":
+            continue
+        elif options2 == "3":
+            useless_room("Vent")
+        elif options2 == "4":
+            view_inventory()
+
+    elif player_class == "stealth":
+        if options2 == "1":
+            useless_room("server room")
+        elif options2 == "2":
+            continue
+
+    elif player_class == "netrunner" and options2 == "1":
+        slow_print("You go inside the server room")
+        slow_print("")
+    
