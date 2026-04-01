@@ -1,4 +1,5 @@
 import time
+import random
 inventory = []
 
 # instead of the text being spammed as a whole it pastes letter by letter by using a function called slow_print
@@ -204,6 +205,10 @@ while True:
         slow_print("This path focuses on fighting enemies head on and surviving through force.")
         slow_print("Weapons and medkits will be especially useful to you.")
         player_class = "combat"
+        slow_print("You feel a surge of power through your arm.")
+        slow_print("A hidden mechanism activates beneath your skin.")
+        slow_print("A built in weapon deploys from your arm.")
+        slow_print("You are now equipped for direct combat.")
         break
     elif player_class == "2":
         slow_print("You picked Stealth.")
@@ -222,3 +227,55 @@ while True:
     else:
         slow_print("invalid input")
         
+# a function for each class             hard part >:(
+
+def combat():
+    global health, power, can_hack, can_stealth, inventory, has_implant_weapon
+
+    health = 120
+    power = random.randint(10,30)
+    has_implant_weapon = True
+    can_hack = False
+    can_stealth = False
+    inventory.append("implant weapon")
+
+    slow_print("You picked Combat.")
+    slow_print("You rely on raw strength and direct confrontation.")
+    slow_print("This path focuses on fighting enemies head on and surviving through force.")
+    slow_print("Weapons and medkits will be especially useful to you.")
+
+def stealth():
+    global health, power, can_hack, can_stealth, inventory, has_implant_weapon
+
+    health = 100
+    power = random.randint(5,10)
+    has_implant_weapon = False
+    can_hack = False
+    can_stealth = True
+
+    slow_print("You picked Stealth.")
+    slow_print("You rely on patience, precision, and staying unseen.")
+    slow_print("This path focuses on avoiding detection, bypassing threats, and using disguise.")
+    slow_print("Careful movement and timing will be the key to your survival.")
+
+def netrunner():
+    global health, power, can_hack, can_stealth, inventory, has_implant_weapon
+
+    health = 80
+    power = random.randint(0,5)
+    has_implant_weapon = False
+    can_hack = True
+    can_stealth = False
+    inventory.append("hacking chip")
+
+    slow_print("You picked Netrunner.")
+    slow_print("You rely on intelligence, hacking, and system control.")
+    slow_print("This path focuses on terminals, locked systems, and digital access.")
+    slow_print("If used correctly, the facility itself can become your greatest weapon.")
+
+if player_class == "combat":
+    combat()
+elif player_class == "stealth":
+    stealth()
+elif player_class == "netrunner":
+    netrunner()
