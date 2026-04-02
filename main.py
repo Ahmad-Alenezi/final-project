@@ -1,7 +1,17 @@
 import time
 import random
-inventory = []
+player = {
+    "name": "",
+    "class": "",
+    "health": 0,
+    "power": 0,
+    "inventory": [],
+    "has_implant_weapon": False,
+    "can_hack": False,
+    "can_stealth": False
 
+
+}
 # instead of the text being spammed as a whole it pastes letter by letter by using a function called slow_print
 def slow_print(text, new_line=True):
     for char in text:
