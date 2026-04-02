@@ -1,6 +1,7 @@
 import time
 import random
 
+# player dictionary (keep at top)
 player = {
     "name": "",
     "class": "",
@@ -11,6 +12,29 @@ player = {
     "has_implant_weapon": False,
     "can_hack": False,
     "can_stealth": False
+}
+
+# enemies dictionary 
+guard1 = {
+    "name": "Guard 1",
+    "health": 80,
+    "power": random.randint(10,15),
+    "has_keycard": True,
+    "has_uniform": False
+}
+
+guard2 = {
+    "name": "Guard 2",
+    "health": 80,
+    "power": random.randint(10,15),
+    "has_keycard": False,
+    "has_uniform": True
+}
+
+drone = {
+    "name": "Drone",
+    "health": 50,
+    "power": random.randint(15,20)
 }
 
 # instead of the text being spammed as a whole it pastes letter by letter by using a function called slow_print
@@ -160,6 +184,8 @@ if choice1 == "1":
             slow_print("invalid input try again")
 elif choice1 == "2":
     slow_print(f"{player['name']}: *ignoring Viktor and continuing*")
+
+# some items
     
 def data_chip():
     slow_print("ACCESSING DATA CHIP...")
@@ -202,6 +228,8 @@ slow_print("*you have three paths to choose from*")
 slow_print("*you must choose how to proceed*")
 print()
 
+
+
 # class selection
 slow_print("select a class")
 slow_print("1-combat")
@@ -209,46 +237,45 @@ slow_print("2-stealth")
 slow_print("3-netrunner")
 
 while True:
-    player_class = slow_input("select a class: ")
-    if player_class == "1":
+    class_choice = slow_input("select a class: ")
+    if class_choice == "1":
         slow_print("You picked Combat.")
         slow_print("You rely on raw strength and direct confrontation.")
         slow_print("This path focuses on fighting enemies head on and surviving through force.")
         slow_print("Weapons and medkits will be especially useful to you.")
-        player_class = "combat"
+        player["class"] = "combat"
         slow_print("You feel a surge of power through your arm.")
         slow_print("A hidden mechanism activates beneath your skin.")
         slow_print("A built in weapon deploys from your arm.")
         slow_print("You are now equipped for direct combat.")
         break
-    elif player_class == "2":
+    elif class_choice == "2":
         slow_print("You picked Stealth.")
         slow_print("You survive by staying unseen and thinking carefully.")
         slow_print("This path focuses on avoiding detection, bypassing threats, and using disguise.")
         slow_print("A single mistake can expose you, but careful choices make escape much easier.")
-        player_class = "stealth"
+        player["class"] = "stealth"
         break
-    elif player_class == "3":
+    elif class_choice == "3":
         slow_print("You picked Netrunner.")
         slow_print("You rely on hacking, system control, and sharp thinking.")
         slow_print("This path focuses on terminals, locked systems, and digital access.")
         slow_print("If you use the facility systems correctly, you may escape without direct combat.")
-        player_class = "netrunner"
+        player["class"] = "netrunner"
         break
     else:
         slow_print("invalid input")
         
 # a function for each class             hard part >:(
 
-def combat():
-    global health, power, can_hack, can_stealth, inventory, has_implant_weapon
+def combat(): 
 
-    player['health'] = 120
-    power = random.randint(10,30)
-    player['has_implant_weapon'] = True
-    player['can_hack'] = False
-    player['can_stealth'] = False
-    player['inventory'].append("implant weapon")
+    player["health"] = 120
+    player["power"] = random.randint(10,30)
+    player["has_implant_weapon"] = True
+    player["can_hack"] = False
+    player["can_stealth"] = False
+    player["inventory"].append("implant weapon")
 
     slow_print("You picked Combat.")
     slow_print("You rely on raw strength and direct confrontation.")
@@ -256,14 +283,14 @@ def combat():
     slow_print("Weapons and medkits will be especially useful to you.")
 
 def stealth():
-    global health, power, can_hack, can_stealth, inventory, has_implant_weapon
 
-    player['health'] = 100
-    power = random.randint(5,10)
-    player['has_implant_weapon'] = False
-    player['can_hack'] = False
-    player['can_stealth'] = True
-    player['inventory'].append("flash bomb")
+    player["health"] = 100
+    player["power"] = random.randint(5,10)
+    player["has_implant_weapon"] = False
+    player["can_hack"] = False
+    player["can_stealth"] = True
+    player["inventory"].append("flash bomb")
+    player["inventory"].append("flash bomb")
 
     slow_print("You picked Stealth.")
     slow_print("You rely on patience, precision, and staying unseen.")
@@ -271,36 +298,110 @@ def stealth():
     slow_print("Careful movement and timing will be the key to your survival.")
 
 def netrunner():
-    global health, power, can_hack, can_stealth, inventory, has_implant_weapon
 
-    player['health'] = 80
-    power = random.randint(0,5)
-    player['has_implant_weapon'] = False
-    player['can_hack'] = True
-    player['can_stealth'] = False
-    player['inventory'].append("hacking chip")
+    player["health"] = 80
+    player["power"] = random.randint(0,5)
+    player["has_implant_weapon"] = False
+    player["can_hack"] = True
+    player["can_stealth"] = False
+    player["inventory"].append("hacking chip")
 
     slow_print("You picked Netrunner.")
     slow_print("You rely on intelligence, hacking, and system control.")
     slow_print("This path focuses on terminals, locked systems, and digital access.")
     slow_print("If used correctly, the facility itself can become your greatest weapon.")
 
-if player_class == "combat":
+if player["class"] == "combat":
     combat()
-elif player_class == "stealth":
+elif player["class"] == "stealth":
     stealth()
-elif player_class == "netrunner":
+elif player["class"] == "netrunner":
     netrunner()
 
-# i will reuse this a lot so i made a function to view inventory 
-def view_inventory():
-    slow_print("Inventory:")
-    
-    if len(player['inventory']) == 0:
-        slow_print("Your inventory is empty.")
+# i will reuse this a lot so i made a function to view inventory (still needs some fixing with items)
+
+def use_flash_bomb(player, enemy):
+
+    slow_print("You throw a flash bomb!")
+    slow_print(f"{enemy['name']} is blinded and stunned!")
+    enemy["stunned"] = True
+    player["inventory"].remove("flash bomb")
+
+def use_hacking_chip(player, enemy):
+    slow_print("You activate the hacking chip!")
+
+    if enemy["name"] == "Drone":
+        enemy["health"] = 0
+        slow_print("The drone sparks violently and explodes!")
     else:
-        for item in player['inventory']:
+        enemy["stunned"] = True
+        slow_print(f"{enemy['name']} is disrupted and stunned!")
+
+    player["inventory"].remove("hacking chip")
+
+def medkit():
+    player["health"] += 30
+    slow_print("You used a medkit.")
+    slow_print(f"Your health is now {player['health']}")
+    player["inventory"].remove("medkit")
+
+
+def view_inventory(enemy=None):
+    while True:
+        slow_print("Inventory:")
+
+        if len(player["inventory"]) == 0:
+            slow_print("Your inventory is empty.")
+            press_enter()
+            break
+
+        for item in player["inventory"]:
             slow_print(f"- {item}")
+
+        print()
+        slow_print("type the item name to use it")
+        slow_print("type (back) to leave")
+
+        item_choice = slow_input("your choice: ").lower()
+
+        if item_choice == "back":
+            break
+
+        if enemy is None:
+            if item_choice == "medkit" and "medkit" in player["inventory"]:
+                medkit()
+                break
+            elif item_choice == "data chip" and "data chip" in player["inventory"]:
+                data_chip()
+            elif item_choice == "implant weapon" and "implant weapon" in player["inventory"]:
+                slow_print("Your implant weapon is always active.")
+                slow_print("It adds 10 damage to every attack")
+            elif item_choice == "flash bomb" and "flash bomb" in player["inventory"]:
+                slow_print("A flash bomb stuns enemies")
+                slow_print("You can't use that right now.")
+            elif item_choice == "hacking chip" and "hacking chip" in player["inventory"]:
+                slow_print("explodes drones and stuns guards")
+                slow_print("You can't use that right now.")
+            else:
+                slow_print("Invalid choice.")
+
+        else:
+            if item_choice == "medkit" and "medkit" in player["inventory"]:
+                medkit()
+                break
+            elif item_choice == "data chip" and "data chip" in player["inventory"]:
+                data_chip()
+            elif item_choice == "implant weapon" and "implant weapon" in player["inventory"]:
+                slow_print("Your implant weapon is always active.")
+            elif item_choice == "flash bomb" and "flash bomb" in player["inventory"]:
+                use_flash_bomb(player, enemy)
+                break
+            elif item_choice == "hacking chip" and "hacking chip" in player["inventory"]:
+                use_hacking_chip(player, enemy)
+                break
+            else:
+                slow_print("Invalid choice.")
+
 
 # going to next room
 
@@ -309,7 +410,7 @@ slow_print("each looks different")
 slow_print("you do not fully know what is inside")
 print()
 
-if player_class == "netrunner":
+if player["class"] == "netrunner":
     slow_print("...static...")
     slow_print("...connection established...")
     print()
@@ -371,27 +472,63 @@ def risky_room(room_name):
         else:
             slow_print("Invalid input")
 
-def guard1():
-    global enemy_health, enemy_power, has_keycard, has_uniform
+def create_guard1():
+    return {
+        "name": "Guard 1",
+        "health": 80,
+        "power": random.randint(10,15),
+        "has_keycard": True,
+        "has_uniform": False,
+        "stunned": False
+    }
 
-    enemy_health = 80
-    enemy_power = random.randint(10,15)
-    has_keycard = True
-    has_uniform = False
+def create_guard2():
+    return {
+        "name": "Guard 2",
+        "health": 80,
+        "power": random.randint(10,15),
+        "has_keycard": False,
+        "has_uniform": True,
+        "stunned": False
+    }
 
-def guard2():
-    global enemy_health, enemy_power, has_keycard, has_uniform
+def create_drone():
+    return {
+        "name": "Drone",
+        "health": 50,
+        "power": random.randint(15,20),
+        "hacked": False
+    }
 
-    enemy_health = 80
-    enemy_power = random.randint(10,15)
-    has_keycard = False
-    has_uniform = True
+def fight_enemy(player, enemy):
+    while player["health"] > 0 and enemy["health"] > 0:
+        slow_print("what do you want to do?")
+        slow_print("1-attack")
+        slow_print("2-view inventory")
+        print()
+        choice = slow_input("your choice (1/2): ")
+        if choice == "1":
+            enemy["health"] -= player["power"]
+            slow_print(f"you deal {player['power']} to {enemy['name']}")
+            slow_print(f"your health: {player['health']}")
+            slow_print(f"enemy health: {enemy['health']}")
+            if enemy["health"] <= 0:
+                slow_print(f"{enemy['name']} has been defeated")
+                print()
+                break
+            elif enemy["health"] > 0:
+                player["health"] -= enemy["power"]
+                slow_print(f"enemy has dealt {enemy['power']} to you")
+                slow_print(f"your health: {player['health']}")
+                slow_print(f"enemy health: {enemy['health']}")
+                if player["health"] <= 0:
+                    slow_print("YOU DIED")
+                    slow_print("ending #2: Containment Successful")
+                    break
+        elif choice == "2": 
+            view_inventory()
+    
 
-def drone():
-    global enemy_health, enemy_power
-
-    enemy_health = 50
-    enemy_power = random.randint(15,20)
 
 
 while True:
@@ -401,7 +538,7 @@ while True:
     slow_print("4-view inventory")  
 
     options2 = slow_input("pick your option: ")
-    if player_class == "combat":
+    if player["class"] == "combat":
         if options2 == "1":
             useless_room("server room")
         elif options2 == "2":
@@ -411,13 +548,13 @@ while True:
         elif options2 == "4":
             view_inventory()
 
-    elif player_class == "stealth":
+    elif player["class"] == "stealth":
         if options2 == "1":
             useless_room("server room")
         elif options2 == "2":
             continue
 
-    elif player_class == "netrunner" and options2 == "1":
+    elif player["class"] == "netrunner" and options2 == "1":
         slow_print("You go inside the server room")
         slow_print("")
     
