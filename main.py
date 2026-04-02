@@ -1,5 +1,6 @@
 import time
 import random
+
 player = {
     "name": "",
     "class": "",
@@ -10,14 +11,13 @@ player = {
     "has_implant_weapon": False,
     "can_hack": False,
     "can_stealth": False
-
-
 }
+
 # instead of the text being spammed as a whole it pastes letter by letter by using a function called slow_print
 def slow_print(text, new_line=True):
     for char in text:
         print(char, end="", flush=True)
-        time.sleep(0.0)     #change the value to from 0.1 0.0 for quick test
+        time.sleep(0.1)     #change the value to from 0.1 0.0 for quick test
     
     if new_line:
         print()
@@ -149,12 +149,12 @@ if choice1 == "1":
         take_chip= slow_input("take data chip (yes/no)?: ").lower()
         if take_chip == "yes":
             slow_print(f"{name}: thank you Viktor I will make sure to expose them")
-            inventory.append("data chip")
-            has_chip = True
+            player["inventory"].append("data chip")
+            player["has_chip"] = True
             break
         elif take_chip == "no":
             slow_print(f"{name}: screw off")
-            has_chip = False
+            player["has_chip"] = False
             break
         else:
             slow_print("invalid input try again")
