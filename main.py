@@ -6,7 +6,7 @@ player = {
     "health": 0,
     "power": 0,
     "inventory": [],
-    "has_chip: False,
+    "has_chip": False,
     "has_implant_weapon": False,
     "can_hack": False,
     "can_stealth": False
