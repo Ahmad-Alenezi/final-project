@@ -557,4 +557,97 @@ while True:
     elif player["class"] == "netrunner" and options2 == "1":
         slow_print("You go inside the server room")
         slow_print("")
+
+
+def combat_path():
+    slow_print("You move toward the Security Wing.")
+    slow_print("The hallway narrows.")
+    slow_print("Sparks burst from overhead panels.")
+    slow_print("You can hear heavy footsteps and the hum of a drone somewhere ahead.")
+    press_enter()
+
+    enemies_defeated = {
+        "gurad 1": False,
+        "gurad 2": False,
+    }
+    while not all(enemies_defeated.values()):
+        slow_print("Security Wing, chose your target: ")
+        print()
+
+        if not enemies_defeated["gurad 1"]:
+            slow_print("1- gurad 1 has keycard ")
+        else:
+            slow_print("1- gurad 1 defeated ")
+        if not enemies_defeated["gurad 2"]:
+            slow_print('2- gurad 2 has medkit ')
+        else:
+            slow_print('2 - gurad 2 defeated ')
+        slow_print('3 - view inventory ')
+        print()
+
+        wing_choice = slow_input(" your choice")
+        
+        # Gurad 1
+        if wing_choice == '1':
+            if enemies_defeated["gurad 1"]:
+                slow_print('guard 1 is dead')
+                press_enter
+                continue
+            slow_print('guard 1 steps into the path')
+            slow_print('guard 1: Halt. You are not authorized to be here.')
+            press_enter
+
+            g1 = create_guard1
+            fight_enemy(player, g1)
+            if player["health"] <= 0:
+                slow_print("Guard 1 collapses.")
+                slow_print("You search his body and find a keycard.")
+                player["inventory"].append("keycard")
+                slow_print("Keycard added to inventory.")
+                enemies_defeated["guard1"] = True
+                press_enter()
+
+            # Guard 2
+
+            elif wing_choice == '2':
+                if enemies_defeated["gurad 2"]:
+                    slow_print("Guard 2 is already defeated.")
+                    press_enter()
+                    continue
+
+            slow_print("Guard 2 is patrolling a side corridor.")
+            slow_print("He spots you immediately.")
+            slow_print("Guard 2: Another escaped subject. This ends now.")
+            press_enter()
+
+            g2 = create_guard2
+            fight_enemy(player, g2)
+
+            if player["health"] <= 0:
+                return
+            slow_print('guard 2 down.')
+            slow_print('you notice a medkit clipped to his belt.')
+            print()
+
+            while True:
+                take_medkit = slow_input('Take the medkit (yes/no): ').lower()
+                if take_medkit == "yes":
+                    player["inventory"].append("medkit")
+                    slow_print('Medkit added to inventory')
+                    break
+                elif take_medkit == "no":
+                    break
+                else:
+                    slow_print("Invalid input")
+            enemies_defeated["gurad 2"] == True
+            press_enter
+
+        # Inventory
+        elif wing_choice == "3":
+            view_inventory()
+        else:
+            slow_input("Invalid input")
+    slow_print("Both guards are down.")
+    slow_print("You move deeper into the Security Wing.")
+
     
