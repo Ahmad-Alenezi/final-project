@@ -37,7 +37,7 @@ def press_enter():
         else:
             slow_print("Invalid input")
 
-name = slow_input("enter your name: ")
+player["name"] = slow_input("enter your name: ")
 
 slow_print("Project: Zero Day")
 press_enter()
