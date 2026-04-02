@@ -37,7 +37,7 @@ def press_enter():
         else:
             slow_print("Invalid input")
 
-palyer["name"] = slow_input("enter your name: ")
+player["name"] = slow_input("enter your name: ")
 
 slow_print("Project: Zero Day")
 press_enter()
@@ -138,7 +138,7 @@ while True:
         slow_print("you can only choose 1 or 2")
 
 if choice1 == "1":
-    slow_print(f"{name}: who are you?")
+    slow_print(f"{player['name']}: who are you?")
     slow_print("Viktor: m-my name is Viktor")
     slow_print("Viktor: I am a scientist and a ripperdoc at Arasaka")
     slow_print("Viktor: I have been trying to leave Arasaka for so long")
@@ -148,18 +148,18 @@ if choice1 == "1":
     while True:
         take_chip= slow_input("take data chip (yes/no)?: ").lower()
         if take_chip == "yes":
-            slow_print(f"{name}: thank you Viktor I will make sure to expose them")
+            slow_print(f"{player['name']}: thank you Viktor I will make sure to expose them")
             player["inventory"].append("data chip")
             player["has_chip"] = True
             break
         elif take_chip == "no":
-            slow_print(f"{name}: screw off")
+            slow_print(f"{player['name']}: screw off")
             player["has_chip"] = False
             break
         else:
             slow_print("invalid input try again")
 elif choice1 == "2":
-    slow_print(f"{name}: *ignoring Viktor and continuing*")
+    slow_print(f"{player['name']}: *ignoring Viktor and continuing*")
     
 def data_chip():
     slow_print("ACCESSING DATA CHIP...")
@@ -194,7 +194,7 @@ def data_chip():
     slow_print("")
 
     slow_print("FINAL NOTE")
-    slow_print(f"{name} is the latest test subject")
+    slow_print(f"{player['name']} is the latest test subject")
     slow_print(f"Subject awakening status: impossible")
 
 slow_print("you need to move")
@@ -319,7 +319,7 @@ if player_class == "netrunner":
     slow_print("Unknown Voice: I am not part of the facility.")
     print()
 
-    slow_print(f"{name}: who is this")
+    slow_print(f"{player['name']}: who is this")
     print()
 
     slow_print("Lucy: My name is Lucy.")
