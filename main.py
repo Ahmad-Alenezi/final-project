@@ -243,12 +243,12 @@ while True:
 def combat():
     global health, power, can_hack, can_stealth, inventory, has_implant_weapon
 
-    health = 120
+    player['health'] = 120
     power = random.randint(10,30)
-    has_implant_weapon = True
-    can_hack = False
-    can_stealth = False
-    inventory.append("implant weapon")
+    player['has_implant_weapon'] = True
+    player['can_hack'] = False
+    player['can_stealth'] = False
+    player['inventory'].append("implant weapon")
 
     slow_print("You picked Combat.")
     slow_print("You rely on raw strength and direct confrontation.")
@@ -258,12 +258,12 @@ def combat():
 def stealth():
     global health, power, can_hack, can_stealth, inventory, has_implant_weapon
 
-    health = 100
+    player['health'] = 100
     power = random.randint(5,10)
-    has_implant_weapon = False
-    can_hack = False
-    can_stealth = True
-    inventory.append("flash bomb")
+    player['has_implant_weapon'] = False
+    player['can_hack'] = False
+    player['can_stealth'] = True
+    player['inventory'].append("flash bomb")
 
     slow_print("You picked Stealth.")
     slow_print("You rely on patience, precision, and staying unseen.")
@@ -273,12 +273,12 @@ def stealth():
 def netrunner():
     global health, power, can_hack, can_stealth, inventory, has_implant_weapon
 
-    health = 80
+    player['health'] = 80
     power = random.randint(0,5)
-    has_implant_weapon = False
-    can_hack = True
-    can_stealth = False
-    inventory.append("hacking chip")
+    player['has_implant_weapon'] = False
+    player['can_hack'] = True
+    player['can_stealth'] = False
+    player['inventory'].append("hacking chip")
 
     slow_print("You picked Netrunner.")
     slow_print("You rely on intelligence, hacking, and system control.")
@@ -296,10 +296,10 @@ elif player_class == "netrunner":
 def view_inventory():
     slow_print("Inventory:")
     
-    if len(inventory) == 0:
+    if len(player['inventory']) == 0:
         slow_print("Your inventory is empty.")
     else:
-        for item in inventory:
+        for item in player['inventory']:
             slow_print(f"- {item}")
 
 # going to next room
