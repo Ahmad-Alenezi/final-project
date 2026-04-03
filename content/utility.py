@@ -28,7 +28,7 @@ def press_enter():
         user_input = slow_input("Press Enter to continue...")
         
         if user_input == "":
-            #print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
+            print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
             StoryPrograss["TextNum"] += 1 # to increase the story progress
             break
         else:

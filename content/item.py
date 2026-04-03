@@ -43,10 +43,6 @@ def data_chip():
     slow_print(f"{player['name']} is the latest test subject")
     slow_print(f"Subject awakening status: impossible")
 
-slow_print("you need to move")
-slow_print("*you have three paths to choose from*")
-slow_print("*you must choose how to proceed*")
-print()
 
 
 def use_flash_bomb(player, enemy):
