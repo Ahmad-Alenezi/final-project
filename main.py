@@ -45,7 +45,7 @@ while True:
 
 if choice1 == "1":
 
-    slow_print_mlti(Story.TalkingToViktor_Choice_1)
+    slow_print_mlti(Story.story[4]["content"])
 
     while True:
         take_chip= slow_input("take data chip (yes/no)?: ").lower()
@@ -102,7 +102,7 @@ slow_print("you do not fully know what is inside")
 print()
 
 if player["class"] == "netrunner":
-    slow_print_mlti(Story.ChosingNetrunner)
+    slow_print_mlti(Story.story[5]["content"])
 
 
 while True:
