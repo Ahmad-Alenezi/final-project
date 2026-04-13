@@ -96,9 +96,13 @@ while True:
         if options2 == "1":
             useless_room("server room")
         elif options2 == "2":
-            combat_security_wing()
-            slow_print("you move to the next room")
-            break
+            result = combat_security_wing()
+
+            if result == "dead":
+                break
+            elif result == "next_room":
+                slow_print("you move to the next room")
+                break
         elif options2 == "3":
             useless_room("Vent")
         elif options2 == "4":
@@ -108,7 +112,13 @@ while True:
         if options2 == "1":
             useless_room("server room")
         elif options2 == "2":
-            continue
+            result = stealth_security_wing()
+
+            if result == "dead":
+                break
+            elif result == "next_room":
+                slow_print("you move to the next room")
+                break
         elif options2 == "3":
             continue
         elif options2 == "4":
@@ -118,7 +128,13 @@ while True:
         if options2 == "1":
             continue
         elif options2 == "2":
-            continue
+            result = netrunner_security_wing()
+
+            if result == "dead":
+                break
+            elif result == "next_room":
+                slow_print("you move to the next room")
+                break
         elif options2 == "3":
             useless_room("vent")
         elif options2 == "4":

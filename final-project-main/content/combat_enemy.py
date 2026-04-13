@@ -33,6 +33,28 @@ def create_drone():
         "stunned": False
     }
 
+def adam_smasher_scene():
+    slow_print("A massive figure steps out of the smoke.")
+    slow_print("Adam Smasher.")
+    slow_print("You instantly realize this is not a fight you can win.")
+    print()
+    slow_print("1-Fight Adam Smasher")
+    slow_print("2-Avoid him")
+
+    while True:
+        choice = slow_input("your choice: ")
+        if choice == "1":
+            slow_print("You charge at Adam Smasher.")
+            slow_print("He crushes you instantly.")
+            slow_print("ENDING #2: Containment Successful")
+            return "dead"
+        elif choice == "2":
+            slow_print("You avoid Adam Smasher and slip past him.")
+            return "escaped"
+        else:
+            slow_print("invalid input")
+
+
 def fight_enemy(player, enemy):
     while player["health"] > 0 and enemy["health"] > 0:
         slow_print("what do you want to do?")
@@ -59,7 +81,7 @@ def fight_enemy(player, enemy):
             if enemy["health"] <= 0:
                 slow_print(f"{enemy['name']} has been defeated")
                 print()
-                break
+                return "win"
 
             elif enemy["health"] > 0:
                 if enemy["stunned"]:
@@ -74,14 +96,14 @@ def fight_enemy(player, enemy):
                     if player["health"] <= 0:
                         slow_print("YOU DIED")
                         slow_print("ending #2: Containment Successful")
-                        break
+                        return "dead"
   
         
         elif choice == "2": 
             result = view_inventory(enemy)
 
             if enemy["health"] <= 0:
-                break
+                return "win"
 
             if result == "keep_turn":
                 continue
