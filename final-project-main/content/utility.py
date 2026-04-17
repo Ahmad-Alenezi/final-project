@@ -7,7 +7,7 @@ from content.dictionaries import *
 def slow_print(text, new_line=True):
     for char in text:
         print(char, end="", flush=True)
-        time.sleep(0.001)     #change the value to from 0.1 0.0 for quick test
+        time.sleep(0.00)     #change the value to from 0.1 0.0 for quick test
     
     if new_line:
         print()
