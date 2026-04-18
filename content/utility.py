@@ -15,7 +15,7 @@ def slow_print(text, new_line=True):
 # loop through array of text and print them all using slow_print
 def slow_print_mlti(texts):
     for text in texts:
-        slow_print(text)
+        slow_print(text.replace("{player['name']}",player["name"]))
 
 # same thing for input but using a function called slow_input
 def slow_input(prompt):
@@ -33,3 +33,13 @@ def press_enter():
             break
         else:
             slow_print("Invalid input")
+def Choiceshandler(choices,msg,output):
+    for i in range(1,len(choices)+1):
+        c=choices[i-1]
+        print(f"{i}-{c}")
+    while True:
+        user_choice=int(input(msg))    
+        if user_choice <= len(choices) and user_choice > 0 : 
+            break
+        print("Wrong choice")
+    return str(user_choice)

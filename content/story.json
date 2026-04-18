@@ -90,9 +90,8 @@
     "you hesitate",
     "you do not know if you can trust him",
     "time is running out",   
-    "\n",
-    "1-Talk to Viktor",
-    "2-ignore Viktor"
+    "\n"
+    
 ]},
         {
         "id": 5,

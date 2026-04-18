@@ -16,13 +16,7 @@ player["name"] = slow_input("enter your name: ")
 Story.StartStory()
 
 
-while True:
-    choice1 = slow_input("your choice: ")
-    if choice1 == "1" or choice1 == "2":
-        break
-    else:
-        slow_print("you can only choose 1 or 2")
-
+choice1=Choiceshandler(["Talk to Viktor","ignore Viktor"],"your choice :","")
 if choice1 == "1":
 
     slow_print_mlti(Story.story[4]["content"])
