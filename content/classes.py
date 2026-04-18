@@ -1,0 +1,52 @@
+import random
+
+from content.utility import *
+from content.dictionaries import *
+
+# class function
+
+def combat(): 
+
+    player["health"] = 120
+    player["max_health"] = 120
+    player["power"] = random.randint(10,30)
+    player["has_implant_weapon"] = True
+    player["can_hack"] = False
+    player["can_stealth"] = False
+    player["inventory"].append("implant weapon")
+
+    slow_print("You picked Combat.")
+    slow_print("You rely on raw strength and direct confrontation.")
+    slow_print("This path focuses on fighting enemies head on and surviving through force.")
+    slow_print("Weapons and medkits will be especially useful to you.")
+
+def stealth():
+
+    player["health"] = 100
+    player["max_health"] = 100
+    player["power"] = random.randint(5,10)
+    player["has_implant_weapon"] = False
+    player["can_hack"] = False
+    player["can_stealth"] = True
+    player["inventory"].append("flash bomb")
+    player["inventory"].append("flash bomb")
+
+    slow_print("You picked Stealth.")
+    slow_print("You rely on patience, precision, and staying unseen.")
+    slow_print("This path focuses on avoiding detection, bypassing threats, and using disguise.")
+    slow_print("Careful movement and timing will be the key to your survival.")
+
+def netrunner():
+
+    player["health"] = 80
+    player["max_health"] = 80
+    player["power"] = random.randint(0,5)
+    player["has_implant_weapon"] = False
+    player["can_hack"] = True
+    player["can_stealth"] = False
+    player["inventory"].append("hacking chip")
+
+    slow_print("You picked Netrunner.")
+    slow_print("You rely on intelligence, hacking, and system control.")
+    slow_print("This path focuses on terminals, locked systems, and digital access.")
+    slow_print("If used correctly, the facility itself can become your greatest weapon.")
