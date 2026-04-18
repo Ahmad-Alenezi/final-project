@@ -15,7 +15,7 @@ def slow_print(text, new_line=True):
 # loop through array of text and print them all using slow_print
 def slow_print_mlti(texts):
     for text in texts:
-        slow_print(text)
+        slow_print(text.replace("{player['name']}",player["name"]))
 
 # same thing for input but using a function called slow_input
 def slow_input(prompt):
