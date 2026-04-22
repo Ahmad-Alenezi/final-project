@@ -6,7 +6,7 @@ import content.story as Story
 # class function
 
 def combat(): 
-
+    player["class"] = "combat"
     player["health"] = 120
     player["max_health"] = 120
     player["power"] = random.randint(10,30)
@@ -21,7 +21,7 @@ def combat():
     slow_print("Weapons and medkits will be especially useful to you.")
 
 def stealth():
-
+    player["class"] = "stealth"
     player["health"] = 100
     player["max_health"] = 100
     player["power"] = random.randint(5,10)
@@ -37,7 +37,7 @@ def stealth():
     slow_print("Careful movement and timing will be the key to your survival.")
 
 def netrunner():
-
+    player["class"] = "netrunner"
     player["health"] = 80
     player["max_health"] = 80
     player["power"] = random.randint(0,5)

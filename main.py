@@ -36,22 +36,13 @@ elif choice1 == "2":
 # class selection
 class_choice = Choiceshandler(["combat", "stealth","netrunner"],"select a class: ",["1","2","3"])
 if class_choice == "1":
-    player["class"] = "combat"
-elif class_choice == "2":
-    player["class"] = "stealth"
-elif class_choice == "3":
-    player["class"] = "netrunner"
-        
-
-
-if player["class"] == "combat":
     combat()
-elif player["class"] == "stealth":
+elif class_choice == "2":
     stealth()
-elif player["class"] == "netrunner":
+elif class_choice == "3":
     netrunner()
 
-
+        
 # going to next room
 slow_print("hallway splits into 3 directions")
 slow_print("each looks different")
