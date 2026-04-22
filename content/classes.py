@@ -2,7 +2,7 @@ import random
 
 from content.utility import *
 from content.dictionaries import *
-
+import content.story as Story 
 # class function
 
 def combat(): 
@@ -50,3 +50,4 @@ def netrunner():
     slow_print("You rely on intelligence, hacking, and system control.")
     slow_print("This path focuses on terminals, locked systems, and digital access.")
     slow_print("If used correctly, the facility itself can become your greatest weapon.")
+    slow_print_mlti(Story.story[5]["content"])

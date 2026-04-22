@@ -38,30 +38,24 @@ def adam_smasher_scene():
     slow_print("Adam Smasher.")
     slow_print("You instantly realize this is not a fight you can win.")
     print()
-    slow_print("1-Fight Adam Smasher")
-    slow_print("2-Avoid him")
 
-    while True:
-        choice = slow_input("your choice: ")
-        if choice == "1":
-            slow_print("You charge at Adam Smasher.")
-            slow_print("He crushes you instantly.")
-            slow_print("ENDING #2: Containment Successful")
-            return "dead"
-        elif choice == "2":
-            slow_print("You avoid Adam Smasher and slip past him.")
-            return "escaped"
-        else:
-            slow_print("invalid input")
+    choice =  Choiceshandler(["Fight Adam Smasher","Avoid him"],"your choice: ",["1","2"]) 
+
+    if choice == "1":
+        slow_print("You charge at Adam Smasher.")
+        slow_print("He crushes you instantly.")
+        slow_print("ENDING #2: Containment Successful")
+        return "dead"
+    elif choice == "2":
+        slow_print("You avoid Adam Smasher and slip past him.")
+        return "escaped"
+
 
 
 def fight_enemy(player, enemy):
     while player["health"] > 0 and enemy["health"] > 0:
-        slow_print("what do you want to do?")
-        slow_print("1-attack")
-        slow_print("2-view inventory")
         print()
-        choice = slow_input("your choice (1/2): ")
+        choice = Choiceshandler(["attack","view inventory"],"what do you want to do?",["1","2"])
        
         if choice == "1":
             damage = player["power"]
@@ -108,8 +102,8 @@ def fight_enemy(player, enemy):
             if result == "keep_turn":
                 continue
         
-        else:
-            slow_print("invalid input")
+        #else:   #Choiceshandler does this for us
+        #    slow_print("invalid input")
 
 
 

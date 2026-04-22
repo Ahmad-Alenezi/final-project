@@ -2,17 +2,13 @@ from content.utility import *
 from content.dictionaries import *
 import json as json
 
-x = {
-    "story": [
-        
-    ]
 
-}
 with open('content/story.json') as f:
     story = json.load(f)["story"]
 
 
 def StartStory():
+    player["name"] = slow_input("enter your name: ")
     slow_print("Project: Zero Day")
     press_enter()
 

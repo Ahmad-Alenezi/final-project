@@ -30,6 +30,14 @@ def risky_room(room_name):
         else:
             slow_print("Invalid input")
 
+def security_wing():
+    if player["class"] == "combat":
+        combat_security_wing()
+    if player["class"] == "stealth":
+        stealth_security_wing
+    if player["class"] == "netrunner":
+        netrunner_security_wing()
+
 def combat_security_wing():
     if player["class"] == "combat":
         slow_print("you enter security wing")

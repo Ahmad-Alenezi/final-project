@@ -33,13 +33,23 @@ def press_enter():
             break
         else:
             slow_print("Invalid input")
+
+
+# You first pass choices such as ["Yes", "No", "IDK"] and then the msg such as "what we will you do ??" and then the kind of output you want from the use like [1,2,3,4] or ["Yes", "No"]
+# we can pass nothing to choises and make the msg have the option like Choiceshandler([], "Do you want to go (Yes/NO)", ["Yes", "No", "Y", "N", "yes","no","NO","YES"]) # look how the first was just [] without any choices 
 def Choiceshandler(choices,msg,output):
+    # print choices that use can take
     for i in range(1,len(choices)+1):
-        c=choices[i-1]
-        print(f"{i}-{c}")
-    while True:
-        user_choice=int(input(msg))    
-        if user_choice <= len(choices) and user_choice > 0 : 
-            break
-        print("Wrong choice")
-    return str(user_choice)
+        c= choices[i-1]
+        slow_print(f"{i}-{c}")
+    
+
+    # take user choice and make sure its valid, if not it will ask again
+    user_choice = input(msg).lower()
+    if user_choice in output : 
+        print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
+        return user_choice
+    else:
+        slow_print("Wrong choice you must choose ") # we can replace it with "invalid input"
+        return Choiceshandler(choices,msg,output) # if the choice was wrong (Not par of output) it will just call it self again until its right
+    
