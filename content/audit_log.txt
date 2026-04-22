@@ -1,0 +1,14 @@
+user have chose: 1
+
+user have chose: 1
+user have chose: yes
+user have chose: 1
+<built-in function localtime>user have chose: 1
+<built-in function localtime>user have chose: yes
+<built-in function localtime>user have chose: 2
+seconds: 3  hours: 1 user have chose: 1
+time: 1:7:50user have chose: 1
+time: 1:7:52user have chose: yes
+[1:10:10] user have chose: 1
+[1:10:11] user have chose: yes
+aw
