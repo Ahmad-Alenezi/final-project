@@ -11,4 +11,39 @@ time: 1:7:50user have chose: 1
 time: 1:7:52user have chose: yes
 [1:10:10] user have chose: 1
 [1:10:11] user have chose: yes
-aw
+aw[18:29:37] user have chose: nawaf
+[18:29:39] user have chose: 
+[18:29:39] user have chose: 
+[18:29:40] user have chose: 
+[18:29:40] user have chose: 
+[18:29:42] user have chose: 1
+[18:29:47] user have chose: yes
+[18:29:49] user have chose: 2
+[18:36:45] user have chose: nawaf
+[18:36:48] user have chose: 
+[18:43:27] user have chose: nawaf
+[18:44:25] user have chose: nawaf
+[18:45:55] user have chose: nawaf
+[18:46:2] user have chose: 
+[18:46:30] user have chose: nawaf
+[18:46:31] user have chose: 
+[18:47:3] user have chose: nawaf
+[18:47:3] user have chose: 
+[18:47:34] user have chose: nawaf
+[18:49:1] user have chose: nawaf
+[18:50:8] user have chose: nawaf
+[18:50:10] user have chose: s
+[18:50:13] user have chose: s
+[18:50:21] user have chose: s
+[19:11:1] user have chose: nawaf
+[19:11:5] user have chose: s
+[19:11:48] user have chose: 
+[19:22:44] user have chose: 
+[19:22:45] user have chose: 
+[19:22:47] user have chose: 1
+[19:22:49] user have chose: yes
+[19:22:51] user have chose: 1
+[19:22:54] user have chose: 5
+[19:22:57] user have chose: 1
+[19:22:59] user have chose: 5
+[19:23:5] user have chose: 4

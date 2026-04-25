@@ -13,10 +13,11 @@ player = {
     "can_stealth": False
 }
 
-StoryPrograss = {
+GameSittings = {
     "TextNum":0, # to store where the player at
     # add save player choices should be here too
-    "defeated_enemy": []
+    "defeated_enemy": [],
+    "OnGoing":True
 }
 # (not needed)
 # guard1 = {
