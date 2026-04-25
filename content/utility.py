@@ -42,12 +42,17 @@ def Choiceshandler(choices,msg,output):
     for i in range(1,len(choices)+1):
         c= choices[i-1]
         slow_print(f"{i}-{c}")
-    
+
 
     # take user choice and make sure its valid, if not it will ask again
     user_choice = input(msg).lower()
     if user_choice in output : 
         print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
+        with open("content/audit_log.txt", "r+") as file:
+            file.readlines()
+            file.write(f"[{time.localtime().tm_hour}:{time.localtime().tm_min}:{time.localtime().tm_sec}] ")
+            file.write(f"user have chose: {user_choice}\n")
+        
         return user_choice
     else:
         slow_print("Wrong choice you must choose ") # we can replace it with "invalid input"
