@@ -50,8 +50,8 @@ slow_print("you do not fully know what is inside")
 print()
 
 
-while True:
-    options2 = Choiceshandler(["Server room","Security Wing","Vent","view inventory"], "pick your option: ", ["1","2","3","4"])
+while GameSittings["OnGoing"]:
+    options2 = Choiceshandler(["Server room","Security Wing","Vent","view inventory","Settings"], "pick your option: ", ["1","2","3","4","5"])
 
     if options2 == "1":
         if player["class"] == "combat" or player["class"] == "stealth":
@@ -76,3 +76,6 @@ while True:
 
     elif options2 == "4":
         view_inventory()
+
+    elif options2 == "5":
+        settings()

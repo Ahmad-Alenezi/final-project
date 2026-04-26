@@ -8,7 +8,7 @@ with open('content/story.json') as f:
 
 
 def StartStory():
-    player["name"] = slow_input("enter your name: ")
+    player["name"] = Choiceshandler([], "enter your name: ","*")
     slow_print("Project: Zero Day")
     press_enter()
 

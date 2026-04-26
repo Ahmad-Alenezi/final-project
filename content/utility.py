@@ -24,15 +24,13 @@ def slow_input(prompt):
 
 # makes sure user only presses enter
 def press_enter():
-    while True:
-        user_input = slow_input("Press Enter to continue...")
-        
-        if user_input == "":
-            print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
-            StoryPrograss["TextNum"] += 1 # to increase the story progress
-            break
-        else:
-            slow_print("Invalid input")
+    user_input = Choiceshandler([],"Type (S) for settings or Press Enter to continue.. ",["","s"]) # 
+    if user_input == "":
+        print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
+        GameSittings["TextNum"] += 1 # to increase the story progress
+    elif user_input == "S":
+        settings()
+
 
 
 # You first pass choices such as ["Yes", "No", "IDK"] and then the msg such as "what we will you do ??" and then the kind of output you want from the use like [1,2,3,4] or ["Yes", "No"]
@@ -46,7 +44,7 @@ def Choiceshandler(choices,msg,output):
 
     # take user choice and make sure its valid, if not it will ask again
     user_choice = input(msg).lower()
-    if user_choice in output : 
+    if user_choice in output or output == "*" : 
         print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
         with open("content/audit_log.txt", "r+") as file:
             file.readlines()
@@ -57,4 +55,18 @@ def Choiceshandler(choices,msg,output):
     else:
         slow_print("Wrong choice you must choose ") # we can replace it with "invalid input"
         return Choiceshandler(choices,msg,output) # if the choice was wrong (Not par of output) it will just call it self again until its right
+    
+def settings():
+    C = Choiceshandler(["Resume","Save","Load","Quit" ], "Select an option: " , ["1","2","3","4"])
+
+    if C == "1":
+        return
+    elif C == "2":
+        # Save()
+        return # save function
+    elif C == "3":
+        # load()
+        return # load Function
+    elif C == "4":
+        GameSittings["OnGoing"] = False
     
