@@ -34,7 +34,7 @@ def security_wing():
     if player["class"] == "combat":
         combat_security_wing()
     if player["class"] == "stealth":
-        stealth_security_wing
+        stealth_security_wing()
     if player["class"] == "netrunner":
         netrunner_security_wing()
 
