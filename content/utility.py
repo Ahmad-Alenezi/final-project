@@ -1,4 +1,6 @@
 import time
+import json
+import hashlib
 from content.dictionaries import *
 # utility functions
 
@@ -62,11 +64,38 @@ def settings():
     if C == "1":
         return
     elif C == "2":
-        # Save()
+         Save()
         return # save function
     elif C == "3":
-        # load()
+         load()
         return # load Function
     elif C == "4":
         GameSittings["OnGoing"] = False
+def Save():
+    save_data = {
+        "player": player,
+        "GameSettings": GameSettings
+    }
+
+    with open("content/save_data.json", "w") as save_file:
+        json.dump(save_data, save_file)
+
+    slow_print("Game Saved Successfully")
+
+
+def Load():
+    global player
+    global GameSettings
+
+    try:
+        with open("content/save_data.json", "r") as save_file:
+            save_data = json.load(save_file)
+
+        player = save_data["player"]
+        GameSettings = save_data["GameSettings"]
+
+        slow_print("Game Loaded Successfully")
+
+    except:
+        slow_print("No save file found")
     
