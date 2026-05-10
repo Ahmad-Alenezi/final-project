@@ -54,12 +54,23 @@ def rooms_select():
             settings()         
 
 def bossFight():
-    return
+    end = adam_smasher_scene()
+
+    if end == "dead":
+        slow_print_mlti(story[36]["content"])
+    elif end == "escaped":
+        if player["has_chip"] == True :
+            slow_print_mlti(story[37]["content"])
+        else: 
+            slow_print_mlti(story[35]["content"])
+       
+    GameSettings["OnGoing"] = False
+    
 def StartStory():
 
     if (player["name"] == ""):
         player["name"] = Choiceshandler([], "enter your name: ","*")
-    for i in range(GameSettings["Progress"], 7):
+    for i in range(GameSettings["Progress"], 8):
 
         if (not GameSettings["OnGoing"]):
             break
