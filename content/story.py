@@ -22,7 +22,7 @@ def rooms_select():
     slow_print("each looks different")
     slow_print("you do not fully know what is inside")
     print()
-    while GameSittings["OnGoing"]:
+    while GameSettings["OnGoing"]:
         options2 = Choiceshandler(["Server room","Security Wing","Vent","view inventory","Settings"], "pick your option: ", ["1","2","3","4","5"])
 
         if options2 == "1":
@@ -34,6 +34,7 @@ def rooms_select():
         elif options2 == "2":
             result = security_wing() # it handel all classes without having to write each case
             if result == "dead":
+                GameSettings["OnGoing"] = False
                 break
             elif result == "next_room":
                 slow_print("you move to the next room")
@@ -58,9 +59,9 @@ def StartStory():
 
     if (player["name"] == ""):
         player["name"] = Choiceshandler([], "enter your name: ","*")
-    for i in range(GameSittings["Progress"], 7):
+    for i in range(GameSettings["Progress"], 7):
 
-        if (not GameSittings["OnGoing"]):
+        if (not GameSettings["OnGoing"]):
             break
 
         

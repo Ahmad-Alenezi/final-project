@@ -31,8 +31,8 @@ def press_enter():
     user_input = Choiceshandler([],"Type (S) for settings or Press Enter to continue.. ",["","s"]) # 
     if user_input == "":
         print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
-        GameSittings["Progress"] += 1 # to increase the story progress
-    elif user_input == "S":
+        GameSettings["Progress"] += 1 # to increase the story progress
+    elif user_input == "s":
         settings()
 
 
@@ -61,7 +61,7 @@ def Choiceshandler(choices,msg,output):
         return Choiceshandler(choices,msg,output) # if the choice was wrong (Not par of output) it will just call it self again until its right
     
 def settings():
-    C = Choiceshandler(["Resume","Save","Load","Quit" ], "Select an option: " , ["1","2","3","4"])
+    C = Choiceshandler(["Resume","Save","Quit" ], "Select an option: " , ["1","2","3"])
 
     if C == "1":
         return
@@ -69,10 +69,7 @@ def settings():
         Save()
         return # save function
     elif C == "3":
-        load()
-        return # load Function
-    elif C == "4":
-        GameSittings["OnGoing"] = False
+        GameSettings["OnGoing"] = False
 
 
 
@@ -89,15 +86,19 @@ def Save():
 
 
 def load():
-    global player
-    global GameSettings
 
     try:
         with open("content/save_data.json", "r") as save_file:
             save_data = json.load(save_file)
 
-        player = save_data["player"]
-        GameSettings = save_data["GameSettings"]
+        playerNew = save_data["player"]
+        GameSettingsNew = save_data["GameSettings"]
+
+        for new in playerNew.keys():
+            player[new] = playerNew[new] 
+
+        for new in GameSettingsNew.keys():
+            GameSettings[new] = GameSettingsNew[new] 
 
         slow_print("Game Loaded Successfully")
 
