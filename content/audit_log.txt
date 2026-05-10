@@ -454,3 +454,12 @@ aw[18:29:37] user have chose: nawaf
 [15:51:21] user choose: 1
 [15:51:21] #################   Start new game   #################
 [15:51:23] user choose: esaf
+[16:18:29] user choose: 1
+[16:18:29] Story is loaded
+[16:18:29] #################   Start new game   #################
+[16:18:30] user choose: fljdhbf
+[16:18:31] user choose: 
+[16:18:31] user choose: 
+[16:18:31] user choose: 
+[16:18:31] user choose: 
+[16:18:32] user choose wrong choice: 

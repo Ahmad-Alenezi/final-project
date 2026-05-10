@@ -9,19 +9,20 @@ from content.combat_enemy import *
 import hashlib
 
 
-
-
 with open('content/story.json', 'rb') as f:
-    story = json.load(f)["story"]
-    f.seek(0)
-    digest = hashlib.file_digest(f, "sha256")
-if digest.hexdigest() == "09d8743d136abe6195a4dede81646052f298859b83750aa037ffcc354a89de88":
-    log(f"Story is loaded")
-else:
-    print(digest.hexdigest())
-    GameSettings["OnGoing"] = False
-    print("story is corrupted")
+        story = json.load(f)["story"]
+        f.seek(0)
+        digest = hashlib.file_digest(f, "sha256")
 
+def fileLoad_check():
+    if digest.hexdigest() == "09d8743d136abe6195a4dede81646052f298859b83750aa037ffcc354a89de88":
+        log(f"Story is loaded")
+        return True
+    else:
+        GameSettings["OnGoing"] = False
+        log(f"Story is broken")
+        print("story is corrupted")
+        return False
     
 
 
