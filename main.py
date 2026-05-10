@@ -18,10 +18,11 @@ menu = Choiceshandler(["       Start new game", "       Load game","       Exit 
 
 if (menu == "1"):
     # main game flow
-    log("Start new game")
+    log("#################   Start new game   #################")
     Story.StartStory() # ask for user name inside
 elif (menu == "2"):
     load()
+    log("#################  Load game start   #################")
     Story.StartStory() # ask for user name inside
 
 
