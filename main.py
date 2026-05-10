@@ -9,11 +9,16 @@ from content.classes import *
 from content.gameplay import *
 from content.combat_enemy import *
 
-
-menu = Choiceshandler(["Start new game", "Load game","Exit game"],"pick an option: ",["1","2","3"])
+print("\033c", end="")
+slow_print("#################     ZERO DAY      #################")
+print()
+slow_print("#################          #################")
+print()
+menu = Choiceshandler(["       Start new game", "       Load game","       Exit game"],"pick an option: ",["1","2","3"])
 
 if (menu == "1"):
     # main game flow
+    log("Start new game")
     Story.StartStory() # ask for user name inside
 elif (menu == "2"):
     load()

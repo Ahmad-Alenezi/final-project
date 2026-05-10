@@ -4,34 +4,8 @@ from content.inventory import *
 
 # combat + enemy functions
 
-def create_guard1():
-    return {
-        "name": "Guard 1",
-        "health": 80,
-        "power": random.randint(5,10),
-        "has_keycard": True,
-        "has_uniform": False,
-        "stunned": False
-    }
 
-def create_guard2():
-    return {
-        "name": "Guard 2",
-        "health": 80,
-        "power": random.randint(5,10),
-        "has_keycard": False,
-        "has_uniform": True,
-        "stunned": False
-    }
 
-def create_drone():
-    return {
-        "name": "Drone",
-        "health": 50,
-        "power": random.randint(10,15),
-        "hacked": False,
-        "stunned": False
-    }
 
 def adam_smasher_scene():
     slow_print("A massive figure steps out of the smoke.")
