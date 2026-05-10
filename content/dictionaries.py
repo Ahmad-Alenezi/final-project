@@ -1,5 +1,6 @@
 
 # dictionaries
+
 player = {
     "name": "",
     "class": "",
@@ -13,8 +14,9 @@ player = {
     "can_stealth": False
 }
 
+
 GameSittings = {
-    "TextNum":0, # to store where the player at
+    "Progress":0, # to store where the player at
     # add save player choices should be here too
     "defeated_enemy": [],
     "OnGoing":True

@@ -16,8 +16,10 @@ def slow_print(text, new_line=True):
 
 # loop through array of text and print them all using slow_print
 def slow_print_mlti(texts):
+    print("========================================")
     for text in texts:
         slow_print(text.replace("{player['name']}",player["name"]))
+    print("========================================")
 
 # same thing for input but using a function called slow_input
 def slow_input(prompt):
@@ -29,7 +31,7 @@ def press_enter():
     user_input = Choiceshandler([],"Type (S) for settings or Press Enter to continue.. ",["","s"]) # 
     if user_input == "":
         print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
-        GameSittings["TextNum"] += 1 # to increase the story progress
+        GameSittings["Progress"] += 1 # to increase the story progress
     elif user_input == "S":
         settings()
 
@@ -64,13 +66,16 @@ def settings():
     if C == "1":
         return
     elif C == "2":
-         Save()
+        Save()
         return # save function
     elif C == "3":
-         load()
+        load()
         return # load Function
     elif C == "4":
         GameSittings["OnGoing"] = False
+
+
+
 def Save():
     save_data = {
         "player": player,
@@ -83,7 +88,7 @@ def Save():
     slow_print("Game Saved Successfully")
 
 
-def Load():
+def load():
     global player
     global GameSettings
 
