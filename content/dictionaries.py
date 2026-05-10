@@ -15,7 +15,7 @@ player = {
 }
 
 
-GameSittings = {
+GameSettings = {
     "Progress":0, # to store where the player at
     # add save player choices should be here too
     "defeated_enemy": [],

@@ -10,6 +10,13 @@ from content.gameplay import *
 from content.combat_enemy import *
 
 
+menu = Choiceshandler(["Start new game", "Load game","Exit game"],"pick an option: ",["1","2","3"])
 
-# main game flow
-Story.StartStory() # ask for user name inside
+if (menu == "1"):
+    # main game flow
+    Story.StartStory() # ask for user name inside
+elif (menu == "2"):
+    load()
+    Story.StartStory() # ask for user name inside
+
+

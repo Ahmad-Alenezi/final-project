@@ -45,7 +45,7 @@ def combat_security_wing():
         slow_print("what do you want to do?")
         print()
         while True:
-            if len(GameSittings["defeated_enemy"]) == 3:
+            if len(GameSettings["defeated_enemy"]) == 3:
                 slow_print("All enemies defeated. The area is clear.")
                 return "next_room"
             
@@ -61,42 +61,42 @@ def combat_security_wing():
                 print()
                 fight1 = slow_input("pick your fight: ").lower()
                 if fight1 == "1":
-                    if "guard1" in GameSittings["defeated_enemy"]:
+                    if "guard1" in GameSettings["defeated_enemy"]:
                         slow_print("guard 1 is already defeated")
                     else:
                         guard1 = create_guard1()
                         result = fight_enemy(player, guard1)
 
                         if result == "win":
-                            GameSittings["defeated_enemy"].append("guard1")
+                            GameSettings["defeated_enemy"].append("guard1")
                             slow_print("You found a keycard!")
                             player["inventory"].append("keycard")
 
                         elif result == "dead":
                             return "dead"
                 elif fight1 == "2":
-                    if "guard2" in GameSittings["defeated_enemy"]:
+                    if "guard2" in GameSettings["defeated_enemy"]:
                         slow_print("guard 2 is already defeated")
                     else:
                         guard2 = create_guard2()
                         result = fight_enemy(player, guard2)
 
                         if result == "win":
-                            GameSittings["defeated_enemy"].append("guard2")
+                            GameSettings["defeated_enemy"].append("guard2")
                             slow_print("You found a medkit!")
                             player["inventory"].append("medkit")
 
                         elif result == "dead":
                             return "dead"
                 elif fight1 == "3":
-                    if "drone" in GameSittings["defeated_enemy"]:
+                    if "drone" in GameSettings["defeated_enemy"]:
                         slow_print("drone is already defeated")
                     else:
                         drone = create_drone()
                         result = fight_enemy(player, drone)
 
                         if result == "win":
-                            GameSittings["defeated_enemy"].append("drone")
+                            GameSettings["defeated_enemy"].append("drone")
 
                         elif result == "dead":
                             return "dead"
@@ -113,7 +113,7 @@ def stealth_security_wing():
         slow_print("what do you want to do?")
         print()
         while True:
-            if len(GameSittings["defeated_enemy"]) == 3:
+            if len(GameSettings["defeated_enemy"]) == 3:
                 slow_print("All enemies defeated. The area is clear.")
                 return "next_room"
             
@@ -129,14 +129,14 @@ def stealth_security_wing():
                 print()
                 fight1 = slow_input("pick your fight: ").lower()
                 if fight1 == "1":
-                    if "guard1" in GameSittings["defeated_enemy"]:
+                    if "guard1" in GameSettings["defeated_enemy"]:
                         slow_print("guard 1 is already defeated")
                     else:
                         guard1 = create_guard1()
                         result = fight_enemy(player, guard1)
 
                         if result == "win":
-                            GameSittings["defeated_enemy"].append("guard1")
+                            GameSettings["defeated_enemy"].append("guard1")
                             slow_print("You found a keycard!")
                             player["inventory"].append("keycard")
 
@@ -147,7 +147,7 @@ def stealth_security_wing():
                     result = fight_enemy(player, guard2)
 
                     if result == "win":
-                        GameSittings["defeated_enemy"].append("guard2")
+                        GameSettings["defeated_enemy"].append("guard2")
                         slow_print("You found a medkit!")
                         player["inventory"].append("medkit")
 
@@ -158,7 +158,7 @@ def stealth_security_wing():
                     result = fight_enemy(player, drone)
 
                     if result == "win":
-                        GameSittings["defeated_enemy"].append("drone")
+                        GameSettings["defeated_enemy"].append("drone")
 
                     elif result == "dead":
                         return "dead"
@@ -175,7 +175,7 @@ def netrunner_security_wing():
         slow_print("what do you want to do?")
         print()
         while True:
-            if len(GameSittings["defeated_enemy"]) == 3:
+            if len(GameSettings["defeated_enemy"]) == 3:
                 slow_print("All enemies defeated. The area is clear.")
                 return "next_room"
             
@@ -191,14 +191,14 @@ def netrunner_security_wing():
                 print()
                 fight1 = slow_input("pick your fight: ").lower()
                 if fight1 == "1":
-                    if "guard1" in GameSittings["defeated_enemy"]:
+                    if "guard1" in GameSettings["defeated_enemy"]:
                         slow_print("guard 1 is already defeated")
                     else:
                         guard1 = create_guard1()
                         result = fight_enemy(player, guard1)
 
                         if result == "win":
-                            GameSittings["defeated_enemy"].append("guard1")
+                            GameSettings["defeated_enemy"].append("guard1")
                             slow_print("You found a keycard!")
                             player["inventory"].append("keycard")
 
@@ -209,7 +209,7 @@ def netrunner_security_wing():
                     result = fight_enemy(player, guard2)
 
                     if result == "win":
-                        GameSittings["defeated_enemy"].append("guard2")
+                        GameSettings["defeated_enemy"].append("guard2")
                         slow_print("You found a medkit!")
                         player["inventory"].append("medkit")
 
@@ -220,7 +220,7 @@ def netrunner_security_wing():
                     result = fight_enemy(player, drone)
 
                     if result == "win":
-                        GameSittings["defeated_enemy"].append("drone")
+                        GameSettings["defeated_enemy"].append("drone")
 
                     elif result == "dead":
                         return "dead"
