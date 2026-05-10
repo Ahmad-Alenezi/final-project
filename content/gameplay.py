@@ -38,30 +38,30 @@ def security_wing():
     slow_print("you see 2 guards and a drone")
     slow_print("what do you want to do?")
     print()
-    while len(GameSettings["Not_Defeated_enemy"]) != 0:        
+    while len(GameSettings['Not_Defeated_enemy']) != 0:        
 
         left_option = []
         left_enemy = []        
-        for i in range(len(GameSettings["Not_Defeated_enemy"])):
+        for i in range(len(GameSettings['Not_Defeated_enemy'])):
             left_option.append(f"{i+1}")
-            left_enemy.append(f"{GameSettings["Not_Defeated_enemy"][i]["name"]}")
+            left_enemy.append(f"{GameSettings['Not_Defeated_enemy'][i]['name']}")
 
         slow_print("defeat all the enemy left")
         fight1 = Choiceshandler(left_enemy, "which enemy do you want to fight: ", left_option)
 
         
-        Current_enemy = GameSettings["Not_Defeated_enemy"][int(fight1)-1]
+        Current_enemy = GameSettings['Not_Defeated_enemy'][int(fight1)-1]
         result = fight_enemy(player, Current_enemy)
 
         if result == "win":
-            log(f"{GameSettings["Not_Defeated_enemy"][int(fight1)-1]["name"]} enemy was defeated")
-            slow_print(f"you killed {GameSettings["Not_Defeated_enemy"].pop(int(fight1)-1)["name"]} and you found a medkit")
-            medkit()
+            log(f"{GameSettings['Not_Defeated_enemy'][int(fight1)-1]['name']} enemy was defeated")
+            slow_print(f"you killed {GameSettings['Not_Defeated_enemy'].pop(int(fight1)-1)['name']} and you found a medkit")
+            player["health"]+= 30
 
 
         elif result == "dead":
                 GameSettings["OnGoing"] = False
-                log(f"Player died becasue {GameSettings["Not_Defeated_enemy"][int(fight1)-1]["name"]}")
+                log(f"Player died becasue {GameSettings['Not_Defeated_enemy'][int(fight1)-1]['name']}")
                 return "dead"
        
 
