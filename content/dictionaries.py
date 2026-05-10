@@ -1,4 +1,4 @@
-
+import random
 # dictionaries
 
 player = {
@@ -18,7 +18,34 @@ player = {
 GameSettings = {
     "Progress":0, # to store where the player at
     # add save player choices should be here too
-    "defeated_enemy": [],
+    "Not_Defeated_enemy": [
+    {
+        "id":1,
+        "name": "Guard 1",
+        "health": 80,
+        "power": random.randint(5,10),
+        "has_keycard": True,
+        "has_uniform": False,
+        "stunned": False
+    },
+    {
+        "id":2,
+        "name": "Guard 2",
+        "health": 80,
+        "power": random.randint(5,10),
+        "has_keycard": False,
+        "has_uniform": True,
+        "stunned": False
+    },
+    {
+        "id":3,
+        "name": "Drone",
+        "health": 50,
+        "power": random.randint(10,15),
+        "hacked": False,
+        "stunned": False
+    }
+] ,
     "OnGoing":True
 }
 # (not needed)
