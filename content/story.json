@@ -4,7 +4,7 @@
         "id": 1,
         "title": "storyStartText",
         "content": [
-             "========================================",
+
     "Darkness.",
     "A sharp ringing fills your ears.",
     "...beep... beep... beep...",
@@ -34,13 +34,12 @@
     "AI: Non compliance will result in termination.",
     "Silence.",
     "You have one chance.",
-    "Escape.",
-     "========================================"]},
+    "Escape."]},
         {
         "id": 2,
         "title": "goingToHallwayText",
         "content":  [
-             "========================================",
+
     "You swing your legs off the table and stand.",
     "Your body feels heavy, but you force yourself forward.",
     "The metal floor is cold beneath your feet.",
@@ -60,14 +59,13 @@
     "The alarm is louder here.",
     "More aggressive.",
     "",
-    "Something is very wrong.",
-     "========================================"
+    "Something is very wrong."
 ]},
         {
         "id": 3,
         "title": "TalkingToViktor",
         "content": [
-             "========================================",
+
     "You hear something.",
     "A faint movement nearby.",
     "You turn your head slowly.",
@@ -85,42 +83,39 @@
     "A signal.",
     "",
     "Viktor: Keep your voice down.",
-    "Viktor: They are listening.",
-     "========================================"
+    "Viktor: They are listening."
 ]
 },
         {
         "id": 4,
         "title": "TalkingToViktor2",
         "content": [
-             "========================================",
+
     "you hesitate",
     "you do not know if you can trust him",
     "time is running out",   
-    "\n",
-     "========================================"
+    "\n"
     
 ]},
         {
         "id": 5,
         "title": "TalkingToViktor_Choice_1",
         "content": [
-             "========================================",
+
     "{player['name']}: who are you?",
     "Viktor: m-my name is Viktor",
     "Viktor: I am a scientist and a ripperdoc at Arasaka",
     "Viktor: I have been trying to leave Arasaka for so long",
     "Viktor: but they will not let me",
     "Viktor: please take this data chip and expose them",
-    "",
-     "========================================"
+    ""
 ]
 },
         {
         "id": 6,
         "title": "ChosingNetrunner",
         "content": [
-             "========================================",
+
     "...static...",
     "...connection established...",
     "",
@@ -159,68 +154,62 @@
 
     "Lucy: Choose carefully.",
     "Lucy: I will be watching.",
-    "",
-     "========================================"
+    ""
 ]},
 {
             "id": 7,
             "title": "CombatPath_Intro",
             "content": [
-                 "========================================",
+    
                 "You move toward the Security Wing.",
                 "The hallway narrows.",
                 "Sparks burst from overhead panels.",
-                "You can hear heavy footsteps and the hum of a drone somewhere ahead.",
-                 "========================================"
+                "You can hear heavy footsteps and the hum of a drone somewhere ahead."
             ]
         },
         {
             "id": 8,
             "title": "CombatPath_Guard1_Encounter",
             "content": [
-                 "========================================",
+    
                 "Guard 1 steps into your path.",
-                "Guard 1: Halt. You are not authorized to be here.",
-                 "========================================"
+                "Guard 1: Halt. You are not authorized to be here."
             ]
         },
         {
             "id": 9,
             "title": "CombatPath_Guard1_Defeated",
             "content": [
-                 "========================================",
+    
                 "Guard 1 collapses.",
                 "You search his body and find a keycard.",
-                "Keycard added to inventory.",
-                 "========================================"
+                "Keycard added to inventory."
             ]
         },
         {
             "id": 10,
             "title": "CombatPath_Guard2_Encounter",
             "content": [
-                 "========================================",
+    
                 "Guard 2 is patrolling a side corridor.",
                 "He spots you immediately.",
-                "Guard 2: Another escaped subject. This ends now.",
-                 "========================================"
+                "Guard 2: Another escaped subject. This ends now."
             ]
         },
         {
             "id": 11,
             "title": "CombatPath_Guard2_Defeated",
             "content": [
-                 "========================================",
+    
                 "Guard 2 goes down.",
-                "You notice a medkit clipped to his belt.",
-                 "========================================"
+                "You notice a medkit clipped to his belt."
             ]
         },
         {
             "id": 12,
             "title": "CombatPath_AdamSmasher_Encounter",
             "content": [
-                 "========================================",
+    
                 "The Security Wing is clear.",
                 "You move toward the exit corridor.",
                 "Then you hear it.",
@@ -234,15 +223,14 @@
                 "Your implant weapon is active.",
                 "But something in your gut tells you this is different.",
                 "This is not a guard. This is not a drone.",
-                "This thing was built to end people like you.",
-                 "========================================"
+                "This thing was built to end people like you."
             ]
         },
         {
             "id": 13,
             "title": "CombatPath_AdamSmasher_Fight",
             "content": [
-                 "========================================",
+    
                 "You raise your implant weapon and charge.",
                 "",
                 "He does not move.",
@@ -254,30 +242,28 @@
                 "Adam Smasher: Pathetic.",
                 "Your vision goes dark.",
                 "Your body stops responding.",
-                "The facility takes you back.",
-                 "========================================"
+                "The facility takes you back."
             ]
         },
         {
             "id": 14,
             "title": "CombatPath_AdamSmasher_Run",
             "content": [
-                 "========================================",
+    
                 "You do not stop.",
                 "You sprint hard to the left.",
                 "Smasher turns but you are already past him.",
                 "",
                 "Adam Smasher: Smart.",
                 "Adam Smasher: Run while you can.",
-                "His voice echoes behind you as you push toward the exit.",
-                 "========================================"
+                "His voice echoes behind you as you push toward the exit."
             ]
         },
         {
             "id": 15,
             "title": "StealthPath_Intro",
             "content": [
-                 "========================================",
+    
                 "You move toward the Vent.",
                 "The narrow shaft is dark and cramped.",
                 "But it is quiet.",
@@ -285,119 +271,110 @@
                 "",
                 "You crawl through the vents carefully.",
                 "Below you, you can hear guards patrolling.",
-                "You must not make a sound.",
-                 "========================================"
+                "You must not make a sound."
             ]
         },
         {
             "id": 16,
             "title": "StealthPath_Camera",
             "content": [
-                 "========================================",
+    
                 "You reach a junction.",
                 "A security camera sweeps left and right below the vent exit.",
                 "You need to drop down, but the camera will catch you if you time it wrong.",
                 "",
                 "1 - Wait for the camera to look away then drop",
-                "2 - Drop down immediately",
-                 "========================================"
+                "2 - Drop down immediately"
             ]
         },
         {
             "id": 17,
             "title": "StealthPath_Camera_Success",
             "content": [
-                 "========================================",
+    
                 "You watch the camera carefully.",
                 "It sweeps left.",
                 "You drop.",
                 "You land silently and press against the wall.",
-                "The camera sweeps back. It saw nothing.",
-                 "========================================"
+                "The camera sweeps back. It saw nothing."
             ]
         },
         {
             "id": 18,
             "title": "StealthPath_Camera_Fail",
             "content": [
-                 "========================================",
+    
                 "You drop too early.",
                 "The camera catches your movement.",
                 "Alarms blare.",
                 "Guards flood the corridor.",
-                "You are surrounded.",
-                 "========================================"
+                "You are surrounded."
             ]
         },
         {
             "id": 19,
             "title": "StealthPath_Guard_Encounter",
             "content": [
-                 "========================================",
+    
                 "You move through the corridor.",
                 "A lone guard is standing near a supply room, his back to you.",
                 "He is wearing a full guard uniform.",
                 "If you had that uniform, you could walk straight to the exit.",
                 "",
                 "1 - Sneak up and take him down quietly",
-                "2 - Slip past him and skip the uniform",
-                 "========================================"
+                "2 - Slip past him and skip the uniform"
             ]
         },
         {
             "id": 20,
             "title": "StealthPath_Guard_TakeDown",
             "content": [
-                 "========================================",
+    
                 "You move silently behind him.",
                 "One swift move. He drops without a sound.",
                 "You take his uniform and put it on.",
-                "Guard Uniform added to inventory.",
-                 "========================================"
+                "Guard Uniform added to inventory."
             ]
         },
         {
             "id": 21,
             "title": "StealthPath_Guard_Skip",
             "content": [
-                 "========================================",
+    
                 "You slip past him carefully.",
                 "He does not notice you.",
-                "But you have no uniform.",
-                 "========================================"
+                "But you have no uniform."
             ]
         },
         {
             "id": 22,
             "title": "StealthPath_Checkpoint_Uniform",
             "content": [
-                 "========================================",
+    
                 "You walk up calmly in your stolen uniform.",
                 "The guard glances at you.",
                 "Guard: Move along.",
-                "He waves you through without a second look.",
-                 "========================================"
+                "He waves you through without a second look."
             ]
         },
         {
             "id": 23,
             "title": "StealthPath_Checkpoint_NoUniform",
             "content": [
-                 "========================================",
+    
                 "You approach without a uniform.",
                 "The guard immediately tenses.",
                 "Guard: Hey. Stop. Identification.",
                 "You have nothing to show him.",
                 "He reaches for his radio.",
-                "Guards swarm the corridor within seconds.",
-                 "========================================"
+                "Guards swarm the corridor within seconds."
             ]
         },
         {
             "id": 24,
             "title": "NetrunnerPath_Intro",
             "content": [
-                 "========================================",
+    
                 "You move toward the Server Room.",
                 "The door slides open as you approach.",
                 "Rows of terminals line the walls, screens flickering with data.",
@@ -405,59 +382,54 @@
                 "Lucy: You made it.",
                 "Lucy: Good. Now listen carefully.",
                 "Lucy: I am going to walk you through this.",
-                "Lucy: Do exactly what I say and you will get out.",
-                 "========================================"
+                "Lucy: Do exactly what I say and you will get out."
             ]
         },
         {
             "id": 25,
             "title": "NetrunnerPath_HackingPuzzle",
             "content": [
-                 "========================================",
+    
                 "Lucy: There is a terminal in front of you.",
                 "Lucy: It controls the door locks in this sector.",
                 "Lucy: The access code is four digits.",
-                "Lucy: I have narrowed it down. Try: 7-4-1-9",
-                 "========================================"
+                "Lucy: I have narrowed it down. Try: 7-4-1-9"
             ]
         },
         {
             "id": 26,
             "title": "NetrunnerPath_HackSuccess",
             "content": [
-                 "========================================",
+    
                 "ACCESS GRANTED.",
                 "The terminal flashes green.",
-                "Lucy: Perfect. Door locks in sector B are now disabled.",
-                 "========================================"
+                "Lucy: Perfect. Door locks in sector B are now disabled."
             ]
         },
         {
             "id": 27,
             "title": "NetrunnerPath_HackFail",
             "content": [
-                 "========================================",
+    
                 "ACCESS DENIED. Incorrect code.",
-                "Lucy: That is wrong. Try again.",
-                 "========================================"
+                "Lucy: That is wrong. Try again."
             ]
         },
         {
             "id": 28,
             "title": "NetrunnerPath_HackFail_Final",
             "content": [
-                 "========================================",
+    
                 "Lucy: Too many failed attempts. The system is locking down.",
                 "Alarms trigger throughout the facility.",
-                "Security drones flood the Server Room.",
-                 "========================================"
+                "Security drones flood the Server Room."
             ]
         },
         {
             "id": 29,
             "title": "NetrunnerPath_DoorChoice",
             "content": [
-                 "========================================",
+    
                 "Lucy: Okay. You are almost out.",
                 "Lucy: There are two doors ahead of you.",
                 "Lucy: Door A leads to the exit corridor.",
@@ -465,80 +437,73 @@
                 "Lucy: Go through Door A. Trust me.",
                 "",
                 "1 - Go through Door A",
-                "2 - Go through Door B",
-                 "========================================"
+                "2 - Go through Door B"
             ]
         },
         {
             "id": 30,
             "title": "NetrunnerPath_DoorA",
             "content": [
-                 "========================================",
+    
                 "You push through Door A.",
                 "Lucy: Yes. Keep moving.",
                 "The corridor opens up ahead.",
-                "You can see the exit gate in the distance.",
-                 "========================================"
+                "You can see the exit gate in the distance."
             ]
         },
         {
             "id": 31,
             "title": "NetrunnerPath_DoorB",
             "content": [
-                 "========================================",
+    
                 "You ignore Lucy and go through Door B.",
                 "Lucy: No! That is the wrong door!",
                 "You walk straight into a security checkpoint.",
                 "Three guards spin around and raise their weapons.",
-                "You have no way to fight them.",
-                 "========================================"
+                "You have no way to fight them."
             ]
         },
         {
             "id": 32,
             "title": "ExitGate_Intro",
             "content": [
-                 "========================================",
+    
                 "You reach the Exit Gate.",
                 "A massive reinforced door stands between you and the outside.",
                 "Emergency lights cast everything in red.",
-                "The alarms are still going.",
-                 "========================================"
+                "The alarms are still going."
             ]
         },
         {
             "id": 33,
             "title": "ExitGate_Keycard",
             "content": [
-                 "========================================",
+    
                 "You swipe the keycard.",
                 "The reader beeps green.",
-                "The door begins to grind open.",
-                 "========================================"
+                "The door begins to grind open."
             ]
         },
         {
             "id": 34,
             "title": "ExitGate_NoKeycard",
             "content": [
-                 "========================================",
+    
                 "You reach for the keycard reader.",
                 "You have no keycard.",
                 "But the lockdown has already fried the security systems.",
-                "The door is jammed open just enough to squeeze through.",
-                 "========================================"
+                "The door is jammed open just enough to squeeze through."
             ]
         },
         {
             "id": 35,
             "title": "ExitGate_Escape",
             "content": [
-                 "========================================",
+    
                 "Cold air rushes in from outside.",
                 "You step through.",
                 "The facility groans behind you.",
-                "You do not look back.",
-                 "========================================"
+                "You do not look back."
             ]
         },
         {
@@ -546,15 +511,13 @@
             "title": "Ending_Good",
             "content": [
                 "ENDING 1: Escaped",
-                "========================================",
                 "{player['name']} escaped the Arasaka facility.",
                 "The facility went into full lockdown behind you.",
                 "You made it out.",
                 "Alive.",
                 "Free.",
                 "But Arasaka remains.",
-                "And they will come looking.",
-                 "========================================"
+                "And they will come looking."
             ]
         },
         {
@@ -562,12 +525,10 @@
             "title": "Ending_Bad",
             "content": [
                 "ENDING 2: Containment Successful",
-                "========================================",
                 "{player['name']} did not make it out.",
                 "Arasaka security has recontained the subject.",
                 "The facility returns to normal operations.",
-                "No one outside will ever know you were here.",
-                 "========================================"
+                "No one outside will ever know you were here."
             ]
         },
         {
@@ -575,7 +536,6 @@
             "title": "Ending_Hero",
             "content": [
                 "ENDING 3: The Truth Exposed",
-                "========================================",
                 "{player['name']} escaped the Arasaka facility.",
                 "But more than that.",
                 "You carried Viktor's Data Chip with you.",
@@ -585,52 +545,55 @@
                 "Within 48 hours the chip was in the hands of every major news network.",
                 "Arasaka could not stop it.",
                 "The world finally saw the truth.",
-                "And they saw your name: {player['name']}.",
-                "========================================"
+                "And they saw your name: {player['name']}."
             ]
         },
         {
             "id": 39,
             "title": "guard1_dialogue",
             "content": [
-                "========================================",
+
                 "Guard 1: Halt.",
                 "Guard 1: This sector is locked down.",
-                "Guard 1: I will get you back to containment.",
-                "========================================"
+                "Guard 1: I will get you back to containment."
             ]
         },
         {
             "id": 40,
             "title": "guard2_dialogue",
             "content": [
-                 "========================================",
+    
                 "Guard 2: Another escaped subject?",
                 "Guard 2: You picked the wrong hallway.",
-                "Guard 2: I am ending this now.",
-                "========================================"
+                "Guard 2: I am ending this now."
             ]
         },
         {
             "id": 41,
             "title": "drone_dialogue",
             "content": [
-                 "========================================",
+    
                 "Security Drone: Unauthorized lifeform detected.",
                 "Security Drone: Scanning target.",
-                "Security Drone: Threat confirmed. Engaging.",
-                "========================================"
+                "Security Drone: Threat confirmed. Engaging."
             ]
         },
         {
             "id": 42,
             "title": "adam_smasher_dailogue",
             "content": [
-                 "========================================",
+    
                 "Adam Smasher: So, you are the escaped experiment.",
                 "Adam Smasher: I expected something stronger.",
-                "Adam Smasher: Run, fight, scream. It all ends the same.",
-                "========================================"
+                "Adam Smasher: Run, fight, scream. It all ends the same."
+            ]
+        },{
+            "id": 43,
+            "title": "choosing_path",
+            "content": [
+                "you need to move"  ,
+                "*you have three paths to choose from*"   ,
+                "*you must choose how to proceed*"
             ]
         }
     ]
