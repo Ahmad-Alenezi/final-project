@@ -15,6 +15,8 @@ def combat():
     player["can_stealth"] = False
     player["inventory"].append("implant weapon")
 
+    log(f"user is a {player["class"]} now")
+
     slow_print("You picked Combat.")
     slow_print("You rely on raw strength and direct confrontation.")
     slow_print("This path focuses on fighting enemies head on and surviving through force.")
@@ -31,6 +33,8 @@ def stealth():
     player["inventory"].append("flash bomb")
     player["inventory"].append("flash bomb")
 
+    log(f"user is a {player["class"]} now")
+
     slow_print("You picked Stealth.")
     slow_print("You rely on patience, precision, and staying unseen.")
     slow_print("This path focuses on avoiding detection, bypassing threats, and using disguise.")
@@ -45,6 +49,8 @@ def netrunner():
     player["can_hack"] = True
     player["can_stealth"] = False
     player["inventory"].append("hacking chip")
+
+    log(f"user is a {player["class"]} now")
 
     slow_print("You picked Netrunner.")
     slow_print("You rely on intelligence, hacking, and system control.")

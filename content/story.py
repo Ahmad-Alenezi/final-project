@@ -11,7 +11,7 @@ from content.combat_enemy import *
 
 with open('content/story.json') as f:
     story = json.load(f)["story"]
-
+log(f"Story is loaded")
 
 
 
@@ -63,7 +63,7 @@ def bossFight():
             slow_print_mlti(story[37]["content"])
         else: 
             slow_print_mlti(story[35]["content"])
-       
+    log("Game ended")
     GameSettings["OnGoing"] = False
     
 def StartStory():

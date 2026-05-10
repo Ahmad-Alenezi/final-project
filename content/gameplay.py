@@ -54,12 +54,14 @@ def security_wing():
         result = fight_enemy(player, Current_enemy)
 
         if result == "win":
-            slow_print(f"you killed {GameSettings["Not_Defeated_enemy"].pop(int(fight1)-1)["name"]} you also found a medkit")
+            log(f"{GameSettings["Not_Defeated_enemy"][int(fight1)-1]["name"]} enemy was defeated")
+            slow_print(f"you killed {GameSettings["Not_Defeated_enemy"].pop(int(fight1)-1)["name"]} and you found a medkit")
             medkit()
 
 
         elif result == "dead":
                 GameSettings["OnGoing"] = False
+                log(f"Player died becasue {GameSettings["Not_Defeated_enemy"][int(fight1)-1]["name"]}")
                 return "dead"
        
 

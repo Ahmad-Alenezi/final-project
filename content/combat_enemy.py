@@ -76,8 +76,7 @@ def fight_enemy(player, enemy):
             if result == "keep_turn":
                 continue
         
-        #else:   #Choiceshandler does this for us
-        #    slow_print("invalid input")
+
 
 
 

@@ -46,13 +46,14 @@ def data_chip():
 
 
 def use_flash_bomb(player, enemy):
-
+    log("user used flash_bomb")
     slow_print("You throw a flash bomb!")
     slow_print(f"{enemy['name']} is blinded and stunned!")
     enemy["stunned"] = True
     player["inventory"].remove("flash bomb")
 
 def use_hacking_chip(player, enemy):
+    log("user add hacking chip")
     slow_print("You activate the hacking chip!")
 
     if enemy["name"] == "Drone":
@@ -70,6 +71,7 @@ def use_hacking_chip(player, enemy):
 
 
 def medkit():
+    log("user used medkit")
     player["health"] += 30
     if player["health"] > player["max_health"]:
         player["health"] = player["max_health"]
