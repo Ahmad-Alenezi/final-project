@@ -408,3 +408,49 @@ aw[18:29:37] user have chose: nawaf
 [15:16:38] user choose: 1
 [15:16:38] Game ended
 [15:16:42] user choose: 
+[15:39:29] user choose: 1
+[15:39:29] #################   Start new game   #################
+[15:39:33] user choose: azzz
+[15:39:41] user choose: 1
+[15:39:41] #################   Start new game   #################
+[15:39:43] user choose: aaa
+[15:41:7] user choose: 1
+[15:41:7] #################   Start new game   #################
+[15:41:9] user choose: ddssrf
+[15:41:58] user choose: 1
+[15:41:58] #################   Start new game   #################
+[15:41:59] user choose: wadaq
+[15:42:4] user choose: 
+[15:42:5] user choose: 
+[15:42:5] user choose: 
+[15:42:7] user choose: 
+[15:42:18] user choose: 1
+[15:42:18] #################   Start new game   #################
+[15:42:25] user choose: 3wqr3
+[15:44:7] user choose wrong choice: & c:/users/user/appdata/local/microsoft/windowsapps/python3.11.exe c:/users/user/desktop/python_work/cyse-130/final_project/project/final-project-main/final-project-main/main.py
+[15:44:10] user choose: 
+[15:44:15] user choose: 1
+[15:44:15] #################   Start new game   #################
+[15:44:16] user choose: awda
+[15:45:24] user choose: 1
+[15:45:24] #################   Start new game   #################
+[15:45:25] user choose: awd
+[15:47:1] user choose wrong choice: & c:/users/user/appdata/local/microsoft/windowsapps/python3.11.exe c:/users/user/desktop/python_work/cyse-130/final_project/project/final-project-main/final-project-main/main.py
+[15:47:6] Story is loaded
+[15:47:8] user choose: 1
+[15:47:8] #################   Start new game   #################
+[15:47:10] user choose: awad
+[15:47:35] Story is loaded
+[15:47:38] user choose: 1
+[15:47:38] #################   Start new game   #################
+[15:47:40] user choose: tryhr
+[15:50:26] user choose: 1
+[15:50:26] #################   Start new game   #################
+[15:50:27] user choose: ews
+[15:51:2] Story is loaded
+[15:51:3] user choose: 1
+[15:51:3] #################   Start new game   #################
+[15:51:5] user choose: wadfa
+[15:51:21] user choose: 1
+[15:51:21] #################   Start new game   #################
+[15:51:23] user choose: esaf
