@@ -71,6 +71,9 @@ def use_hacking_chip(player, enemy):
 
 
 def medkit():
+    if "medkit" not in player["inventory"]:
+        slow_print("You do not have a medkit")
+        return
     log("user used medkit")
     player["health"] += 30
     if player["health"] > player["max_health"]:

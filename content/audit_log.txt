@@ -335,3 +335,76 @@ aw[18:29:37] user have chose: nawaf
 [14:21:0] user choose: 1
 [14:21:8] user choose: 
 [14:21:11] user choose: 2
+[15:8:35] Story is loaded
+[15:8:43] Story is loaded
+[15:8:47] user choose: 1
+[15:8:47] #################   Start new game   #################
+[15:8:50] user choose: azziz
+[15:9:2] user choose: 
+[15:9:4] user choose: 
+[15:9:5] user choose: 
+[15:9:6] user choose: 
+[15:9:9] user choose: 2
+[15:9:14] user choose: 
+[15:9:15] user choose: 1
+[15:9:15] user is a combat now
+[15:9:21] user choose: 
+[15:9:24] user choose: 1
+[15:9:28] user choose: 
+[15:9:30] user choose: 1
+[15:9:35] user choose: 
+[15:9:39] user choose: 2
+[15:9:42] user choose: 1
+[15:9:43] user choose: 1
+[15:9:47] user choose: 1
+[15:9:48] user choose: 1
+[15:9:48] Guard 1 enemy was defeated
+[15:9:48] user used medkit
+[15:14:58] Story is loaded
+[15:15:2] user choose: 1
+[15:15:2] #################   Start new game   #################
+[15:15:5] user choose: aziz
+[15:15:6] user choose: 
+[15:15:7] user choose: 
+[15:15:8] user choose: 
+[15:15:9] user choose: 
+[15:15:11] user choose: 1
+[15:15:13] user choose: yes
+[15:15:16] user choose: 
+[15:15:19] user choose: 1
+[15:15:19] user is a combat now
+[15:15:20] user choose: 
+[15:15:21] user choose: 5
+[15:15:25] user choose: 2
+[15:15:25] game was saved
+[15:15:29] user choose: 5
+[15:15:32] user choose: 3
+[15:15:37] user choose: 
+[15:15:48] Story is loaded
+[15:15:50] user choose: 2
+[15:15:50] game was loaded
+[15:15:50] #################  Load game start   #################
+[15:15:57] user choose: 2
+[15:16:0] user choose: 1
+[15:16:1] user choose: 1
+[15:16:2] user choose: 1
+[15:16:2] user choose: 1
+[15:16:8] user choose: 1
+[15:16:8] Guard 1 enemy was defeated
+[15:16:11] user choose: 1
+[15:16:12] user choose: 1
+[15:16:13] user choose: 1
+[15:16:14] user choose: 1
+[15:16:14] user choose: 1
+[15:16:15] user choose: 1
+[15:16:15] Guard 2 enemy was defeated
+[15:16:18] user choose: 1
+[15:16:19] user choose: 1
+[15:16:21] user choose: 1
+[15:16:22] user choose: 1
+[15:16:22] user choose: 1
+[15:16:22] Drone enemy was defeated
+[15:16:34] user choose: 
+[15:16:38] user choose: 1
+[15:16:38] Game ended
+[15:16:42] user choose: 
