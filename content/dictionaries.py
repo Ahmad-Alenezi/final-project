@@ -18,7 +18,7 @@ player = {
 GameSettings = {
     "Progress":0, # to store where the player at
     # add save player choices should be here too
-    "defeated_enemy": [],
+    "Not_Defeated_enemy": ["guard 1","guard 2", "drone"] ,
     "OnGoing":True
 }
 # (not needed)
