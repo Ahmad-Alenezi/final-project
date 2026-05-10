@@ -36,7 +36,11 @@ def press_enter():
         settings()
 
 
-
+def log(Text):
+     with open("content/audit_log.txt", "r+") as file:
+            file.readlines()
+            file.write(f"[{time.localtime().tm_hour}:{time.localtime().tm_min}:{time.localtime().tm_sec}] ")
+            file.write(f"{Text}\n")
 # You first pass choices such as ["Yes", "No", "IDK"] and then the msg such as "what we will you do ??" and then the kind of output you want from the use like [1,2,3,4] or ["Yes", "No"]
 # we can pass nothing to choises and make the msg have the option like Choiceshandler([], "Do you want to go (Yes/NO)", ["Yes", "No", "Y", "N", "yes","no","NO","YES"]) # look how the first was just [] without any choices 
 def Choiceshandler(choices,msg,output):
@@ -50,13 +54,11 @@ def Choiceshandler(choices,msg,output):
     user_choice = input(msg).lower()
     if user_choice in output or output == "*" : 
         print("\033c", end="") # to clear terminal after pressing enter need to be reviewd 
-        with open("content/audit_log.txt", "r+") as file:
-            file.readlines()
-            file.write(f"[{time.localtime().tm_hour}:{time.localtime().tm_min}:{time.localtime().tm_sec}] ")
-            file.write(f"user have chose: {user_choice}\n")
+        log(f"user choose: {user_choice}")
         
         return user_choice
     else:
+        log(f"user choose wrong choice: {user_choice}")
         slow_print("Wrong choice you must choose ") # we can replace it with "invalid input"
         return Choiceshandler(choices,msg,output) # if the choice was wrong (Not par of output) it will just call it self again until its right
     
@@ -81,12 +83,11 @@ def Save():
 
     with open("content/save_data.json", "w") as save_file:
         json.dump(save_data, save_file)
-
+    log("game was saved")
     slow_print("Game Saved Successfully")
 
 
 def load():
-
     try:
         with open("content/save_data.json", "r") as save_file:
             save_data = json.load(save_file)
@@ -101,7 +102,7 @@ def load():
             GameSettings[new] = GameSettingsNew[new] 
 
         slow_print("Game Loaded Successfully")
-
+        log("game was loaded")
     except:
         slow_print("No save file found")
     
